@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- 1432 Digits with rainbow stroke and smaller scale -->
+    <path
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 33,50 L 37,45 L 37,70 M 50,70 L 50,45 L 42,60 L 52,60 M 55,50 C 55,44 65,44 65,51 C 65,55 61,58 58,58 C 61,58 65,62 65,66 C 65,73 55,73 55,68 M 69,50 C 69,44 79,44 79,52 C 79,60 69,70 69,70 L 79,70">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="33"
+                android:startY="45"
+                android:endX="79"
+                android:endY="70">
+                <item android:color="#E40303" android:offset="0.0" />
+                <item android:color="#FF8C00" android:offset="0.2" />
+                <item android:color="#FFED00" android:offset="0.4" />
+                <item android:color="#008026" android:offset="0.6" />
+                <item android:color="#24408E" android:offset="0.8" />
+                <item android:color="#732982" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
